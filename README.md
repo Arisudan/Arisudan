@@ -3,6 +3,7 @@
 <h3 align="center">
 Embedded Systems Engineer in Training | IoT Developer | AI Enthusiast | Real-Time Systems Engineer
 </h3>
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Arisudan&label=Profile%20Views&color=blue&style=for-the-badge" alt="Profile Views"/>
