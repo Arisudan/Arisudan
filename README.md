@@ -1,340 +1,452 @@
-
-<!-- ========================================================= -->
-<!-- ARISUDAN TH. | GITHUB PROFILE -->
-<!-- Robotics | Autonomous Systems | Embedded AI -->
-<!-- ========================================================= -->
-
-<h1 align="center">ARISUDAN TH.</h1>
-
-<h3 align="center">
-  ROBOTICS ENGINEER &nbsp;·&nbsp; EMBEDDED SYSTEMS &nbsp;·&nbsp; AUTONOMOUS AI
-</h3>
-
+<!-- ===== ANIMATED HEADER ===== -->
 <p align="center">
-  <samp>
-    Building intelligent machines that perceive, navigate and interact with the real world.
-  </samp>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=ARISUDAN%20TH.&fontSize=72&fontColor=ffffff&fontAlign=50&fontAlignY=38&animation=fadeIn&desc=Embedded%20Systems%20%C2%B7%20Robotics%20%C2%B7%20Autonomous%20AI&descAlign=50&descAlignY=62&descSize=22" alt="ARISUDAN TH. | Embedded Systems · Robotics · Autonomous AI" width="100%" />
 </p>
 
-<!-- KEEPING YOUR ORIGINAL ANIMATED BANNER -->
+<p align="center">
+  <a href="https://github.com/Arisudan">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=900&height=60&lines=ARISUDAN+TH.;EMBEDDED+SYSTEMS+%C2%B7+ROBOTICS+%C2%B7+AUTONOMOUS+AI;Software+Engineer+Intern+%40+HTIC%2C+IIT+Madras+Research+Park;Drones+that+see%2C+navigate+and+decide;PX4+%C2%B7+ROS+2+%C2%B7+Jetson+Orin+NX+%C2%B7+Visual+SLAM;OPEN+TO+WORK" alt="Typing animation" />
+  </a>
+</p>
+
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Arisudan&label=PROFILE%20VIEWS&color=00D9FF&style=flat-square" />
-  <img src="https://img.shields.io/github/followers/Arisudan?label=FOLLOWERS&style=flat-square&color=8A2BE2" />
-  <img src="https://img.shields.io/github/stars/Arisudan?affiliations=OWNER&label=TOTAL%20STARS&style=flat-square&color=00D9FF" />
+  <img src="https://img.shields.io/badge/STATUS-OPEN_TO_WORK-00E676?style=for-the-badge&labelColor=0D1117" />
+  <img src="https://komarev.com/ghpvc/?username=Arisudan&label=PROFILE%20VIEWS&color=00D9FF&style=for-the-badge&labelColor=0D1117" />
+  <img src="https://img.shields.io/github/followers/Arisudan?label=FOLLOWERS&style=for-the-badge&color=8A2BE2&labelColor=0D1117" />
 </p>
 
----
+<!-- ===== NAV ===== -->
+<p align="center">
+  <a href="#hire"><img src="https://img.shields.io/badge/HIRE_ME-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
+  <a href="#about"><img src="https://img.shields.io/badge/ABOUT-0D1117?style=for-the-badge&logo=readme&logoColor=00D9FF" /></a>
+  <a href="#city"><img src="https://img.shields.io/badge/3D_CITY-0D1117?style=for-the-badge&logo=blender&logoColor=F5792A" /></a>
+  <a href="#projects"><img src="https://img.shields.io/badge/PROJECTS-0D1117?style=for-the-badge&logo=github&logoColor=8A2BE2" /></a>
+  <a href="#stack"><img src="https://img.shields.io/badge/TECH_STACK-0D1117?style=for-the-badge&logo=nvidia&logoColor=76B900" /></a>
+  <a href="#journey"><img src="https://img.shields.io/badge/JOURNEY-0D1117?style=for-the-badge&logo=target&logoColor=FF6F00" /></a>
+  <a href="#contact"><img src="https://img.shields.io/badge/CONTACT-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
+</p>
 
-## 01 / ENGINEERING IDENTITY
+<br/>
+
+<!-- ===== HIRE ME IN 30 SECONDS ===== -->
+<a name="hire"></a>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=52&section=header&text=HIRE%20ME%20IN%2030%20SECONDS&fontSize=22&fontColor=00D9FF&fontAlignY=55" alt="Hire me in 30 seconds" width="100%" />
+</p>
+
+<table align="center" width="100%">
+  <tr>
+    <td width="26%" align="center"><b>🎯 LOOKING FOR</b></td>
+    <td>Robotics, autonomy, embedded and edge-AI engineering roles</td>
+  </tr>
+  <tr>
+    <td align="center"><b>🧠 WHAT I DO</b></td>
+    <td>Autonomous UAVs · Visual SLAM · GPS-denied navigation · Perception on Jetson</td>
+  </tr>
+  <tr>
+    <td align="center"><b>🛠️ CORE STACK</b></td>
+    <td><code>PX4</code> <code>ROS 2</code> <code>C/C++</code> <code>Python</code> <code>CUDA</code> <code>TensorRT</code> <code>OpenCV</code> <code>FreeRTOS</code></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🏢 NOW</b></td>
+    <td>Software Engineer Intern · HTIC, IIT Madras Research Park</td>
+  </tr>
+  <tr>
+    <td align="center"><b>🎓 EDUCATION</b></td>
+    <td>M.E. Embedded &amp; Real-Time Systems · PSG College of Technology</td>
+  </tr>
+  <tr>
+    <td align="center"><b>🏆 RECOGNITION</b></td>
+    <td>IEEE EU-REKA 2023 Finalist · IEEE student branch leadership</td>
+  </tr>
+  <tr>
+    <td align="center"><b>📍 LOCATION</b></td>
+    <td>Chennai, India</td>
+  </tr>
+  <tr>
+    <td align="center"><b>📬 REACH ME</b></td>
+    <td><a href="mailto:arisudant@gmail.com">arisudant@gmail.com</a> · <a href="https://linkedin.com/in/arisudanth">LinkedIn</a></td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- ===== ABOUT ===== -->
+<a name="about"></a>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=52&section=header&text=ABOUT&fontSize=22&fontColor=00D9FF&fontAlignY=55" alt="About" width="100%" />
+</p>
 
 ```text
-NAME       : ARISUDAN TH.
-ROLE       : SOFTWARE ENGINEER INTERN
-ORGANISATION: HTIC, IIT MADRAS RESEARCH PARK
-EDUCATION  : M.E. EMBEDDED & REAL-TIME SYSTEMS
-             PSG COLLEGE OF TECHNOLOGY
-FOCUS      : ROBOTICS / AUTONOMY / EDGE AI
-LOCATION   : CHENNAI, INDIA
+NAME         : ARISUDAN TH.
+ROLE         : SOFTWARE ENGINEER INTERN @ HTIC, IIT MADRAS RESEARCH PARK
+EDUCATION    : M.E. EMBEDDED & REAL-TIME SYSTEMS, PSG COLLEGE OF TECHNOLOGY
+FOCUS        : ROBOTICS / AUTONOMY / EDGE AI
+LOCATION     : CHENNAI, INDIA
 ```
 
-I am an engineer driven by the intersection of **robotics, embedded intelligence, autonomous systems and real-time computing**.
+I build **systems that sense, understand and act**: autonomous UAVs, Visual SLAM pipelines and edge-AI perception running on NVIDIA Jetson.
 
-Currently working as a Software Engineer Intern at **HTIC, IIT Madras Research Park**, where my professional journey revolves around engineering intelligent systems and exploring technologies that bridge software with the physical world.
-
-Having completed my M.E. in Embedded and Real-Time Systems at PSG College of Technology, I bring together a foundation in electrical and electronics engineering with practical experience in embedded development, computer vision, robotics and autonomous drone technologies.
-
-My primary engineering interests include:
-
-- **Autonomous Robotics:** UAV autonomy, navigation, localization and obstacle avoidance.
-- **Embedded Engineering:** Real-time systems, microcontrollers, firmware and hardware-software integration.
-- **Visual Intelligence:** Computer vision, Visual SLAM, object detection and depth estimation.
-- **Edge AI:** NVIDIA Jetson, CUDA, TensorRT and deployment of intelligent perception systems.
-- **Robotics Software:** ROS 2, PX4, MAVLink and Gazebo simulation.
-
-My approach is simple:
-
+> [!TIP]
 > Don't just build software. Build systems that can sense, understand and act.
 
----
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="25%"><h3>🛸</h3><b>AUTONOMY</b><br/><sub>GPS-denied flight<br/>Obstacle avoidance<br/>Path planning</sub></td>
+    <td align="center" width="25%"><h3>👁️</h3><b>PERCEPTION</b><br/><sub>Visual SLAM · VIO<br/>YOLO · RF-DETR<br/>Depth estimation</sub></td>
+    <td align="center" width="25%"><h3>⚡</h3><b>EDGE AI</b><br/><sub>Jetson Orin NX<br/>CUDA · TensorRT<br/>Real-time inference</sub></td>
+    <td align="center" width="25%"><h3>🔩</h3><b>EMBEDDED</b><br/><sub>STM32 · ESP32<br/>FreeRTOS<br/>Firmware integration</sub></td>
+  </tr>
+</table>
 
-## 02 / CURRENT ENGINEERING FOCUS
+```mermaid
+flowchart LR
+  S[Sense<br/>RealSense · LiDAR · IMU] --> P[Perceive<br/>SLAM · YOLO · Depth]
+  P --> D[Decide<br/>Mapping · Path Planning]
+  D --> A[Act<br/>PX4 · MAVLink · Motors]
+  A -.->|feedback| S
+```
 
+<br/>
+
+<!-- ===== 3D CITY ===== -->
+<a name="city"></a>
 <p align="center">
-  <img src="https://img.shields.io/badge/01-AUTONOMOUS_ROBOTICS-00D9FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/02-EMBEDDED_AI-8A2BE2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/03-EDGE_COMPUTING-00D9FF?style=for-the-badge" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=52&section=header&text=3D%20CONTRIBUTION%20CITY&fontSize=22&fontColor=00D9FF&fontAlignY=55" alt="3D contribution city" width="100%" />
 </p>
 
-| DOMAIN | ENGINEERING INTEREST |
-|:---|:---|
-| UAV Systems | GPS-denied navigation and autonomous flight |
-| Flight Control | PX4, Pixhawk and MAVLink integration |
-| Localization | Visual SLAM, VIO and sensor fusion |
-| Perception | YOLO, RF-DETR and depth estimation |
-| Mapping | 2D occupancy grids and environment mapping |
-| Edge Intelligence | Jetson Orin NX, CUDA and TensorRT |
-| Robotics Middleware | ROS 2 and Gazebo |
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
+    <img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D contribution graph" width="100%" />
+  </picture>
+</p>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arisudan/Arisudan/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/Arisudan/Arisudan/output/github-snake.svg" alt="Snake animation" width="100%" />
+  </picture>
+</p>
 
-## 03 / SELECTED ENGINEERING PROJECTS
+<p align="center">
+  <a href="https://thegitcity.com/">
+    <img src="https://img.shields.io/badge/EXPLORE_MY_BUILDING_IN_GIT_CITY-3D_INTERACTIVE-8A2BE2?style=for-the-badge&logo=threedotjs&logoColor=white&labelColor=0D1117" />
+  </a>
+</p>
 
-A selection of projects exploring autonomous systems, embedded intelligence and computer vision.
+<br/>
 
-### 01 — DRONELITE | AUTONOMOUS UAV ENGINEERING
+<!-- ===== PROJECTS ===== -->
+<a name="projects"></a>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=52&section=header&text=FEATURED%20PROJECTS&fontSize=22&fontColor=00D9FF&fontAlignY=55" alt="Featured projects" width="100%" />
+</p>
 
-**Repository:** [DroneLite](https://github.com/Arisudan/DroneLite)
+<p align="center"><sub>Click any card to open the repository</sub></p>
 
-Exploring autonomous UAV systems, onboard intelligence and perception-driven navigation.
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/Arisudan/Drone-1.5"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Arisudan&repo=Drone-1.5&theme=tokyonight&hide_border=true" /></a><br/>
+      <sub>🛸 GPS-denied autonomous quadrotor</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/Arisudan/DroneLite"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Arisudan&repo=DroneLite&theme=tokyonight&hide_border=true" /></a><br/>
+      <sub>🚁 Autonomous UAV engineering</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Arisudan/ORB_SLAM3_D435i_ROS2_Setup"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Arisudan&repo=ORB_SLAM3_D435i_ROS2_Setup&theme=tokyonight&hide_border=true" /></a><br/>
+      <sub>🗺️ Visual SLAM with RealSense D435i</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Arisudan/Walle_GCS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Arisudan&repo=Walle_GCS&theme=tokyonight&hide_border=true" /></a><br/>
+      <sub>📡 UAV ground control station</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Arisudan/Walle_FPV"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Arisudan&repo=Walle_FPV&theme=tokyonight&hide_border=true" /></a><br/>
+      <sub>🎥 FPV and companion computer integration</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Arisudan/Lane-Detection-YOLO-V8"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Arisudan&repo=Lane-Detection-YOLO-V8&theme=tokyonight&hide_border=true" /></a><br/>
+      <sub>🚗 Lane and object detection for ADAS</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Arisudan/Optical-Flow-using-Lucas-Kanade"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Arisudan&repo=Optical-Flow-using-Lucas-Kanade&theme=tokyonight&hide_border=true" /></a><br/>
+      <sub>🌀 Lucas-Kanade motion estimation</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Arisudan/AI-Enhanced-Infotainment-System"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Arisudan&repo=AI-Enhanced-Infotainment-System&theme=tokyonight&hide_border=true" /></a><br/>
+      <sub>🎙️ ASTER AI infotainment prototype</sub>
+    </td>
+  </tr>
+</table>
 
-- Autonomous drone architecture and system integration.
-- Embedded computing and onboard perception.
-- Real-time robotics and intelligent decision-making.
+### Flagship: Drone 1.5 system architecture
 
-`UAV` `PX4` `ROS 2` `EDGE AI`
+```mermaid
+flowchart LR
+  A[Intel RealSense D435i] --> C[Jetson Orin NX<br/>Companion Computer]
+  B[LiDAR] --> C
+  C -->|Visual SLAM · Mapping · Path Planning| D[Pixhawk 6X<br/>PX4 Flight Stack]
+  D -->|MAVLink| C
+  D --> E[Motors and ESCs]
+  F[Gazebo Simulation] -.->|Validation| C
+```
 
-### 02 — DRONE 1.5 | GPS-DENIED AUTONOMOUS NAVIGATION
+<!-- ADD YOUR DRONE DEMO GIF, then uncomment:
+<p align="center"><img src="assets/drone-demo.gif" width="85%" /></p>
+-->
 
-**Repository:** [Drone-1.5](https://github.com/Arisudan/Drone-1.5)
+<details>
+<summary><b>🛸 Drone 1.5: GPS-denied autonomous navigation</b></summary>
 
-Development of an indoor autonomous quadrotor designed to operate in GPS-denied environments.
+<br/>
 
-- Pixhawk 6X with PX4 flight stack.
-- NVIDIA Jetson Orin NX companion computing.
-- Intel RealSense D435i for visual perception and localization.
-- LiDAR-assisted obstacle avoidance.
-- Mapping, path planning and autonomous navigation.
-- Gazebo-based simulation and validation.
+<table width="100%">
+  <tr><td width="30%"><b>Platform</b></td><td>Indoor quadrotor for GPS-denied environments</td></tr>
+  <tr><td><b>Flight stack</b></td><td>Pixhawk 6X with PX4</td></tr>
+  <tr><td><b>Compute</b></td><td>NVIDIA Jetson Orin NX companion computer</td></tr>
+  <tr><td><b>Sensing</b></td><td>Intel RealSense D435i and LiDAR-assisted obstacle avoidance</td></tr>
+  <tr><td><b>Autonomy</b></td><td>Mapping, path planning and autonomous navigation</td></tr>
+  <tr><td><b>Validation</b></td><td>Gazebo-based simulation</td></tr>
+</table>
 
-`PIXHAWK 6X` `PX4` `JETSON ORIN NX` `REALSense` `GAZEBO`
+`PIXHAWK 6X` `PX4` `JETSON ORIN NX` `REALSENSE` `GAZEBO`
+</details>
 
-### 03 — WALLE GCS | GROUND CONTROL STATION
+<details>
+<summary><b>🗺️ Visual SLAM: ORB-SLAM3 with RealSense D435i</b></summary>
 
-**Repository:** [Walle_GCS](https://github.com/Arisudan/Walle_GCS)
+<br/>
 
-Ground control software for UAV communication, monitoring and mission-oriented workflows.
+<table width="100%">
+  <tr><td width="30%"><b>Method</b></td><td>Stereo and visual-inertial SLAM workflows</td></tr>
+  <tr><td><b>Sensor</b></td><td>RealSense D435i integration on ROS 2</td></tr>
+  <tr><td><b>Evaluation</b></td><td>Trajectory evaluation and localization analysis</td></tr>
+</table>
 
-`UAV` `GROUND CONTROL` `TELEMETRY`
+`ORB-SLAM3` `ROS 2` `VIO` `REALSENSE`
+</details>
 
-### 04 — WALLE FPV | COMPANION COMPUTER INTEGRATION
+<details>
+<summary><b>🚗 Lane Detection: YOLOv8 + OpenCV</b></summary>
 
-**Repository:** [Walle_FPV](https://github.com/Arisudan/Walle_FPV)
+<br/>
 
-FPV-oriented UAV development and companion-computer integration.
-
-`FPV` `UAV` `EMBEDDED COMPUTING`
-
-### 05 — VISUAL SLAM | INTEL REALSENSE D435i
-
-**Repository:** [ORB_SLAM3_D435i_ROS2_Setup](https://github.com/Arisudan/ORB_SLAM3_D435i_ROS2_Setup)
-
-Exploring visual localization and mapping using ORB-SLAM3 and Intel RealSense.
-
-- Stereo and visual-inertial SLAM workflows.
-- RealSense D435i sensor integration.
-- ROS 2-based robotics development.
-- Trajectory evaluation and localization analysis.
-
-`ORB-SLAM3` `REALSense D435i` `ROS 2` `VIO`
-
-### 06 — LANE DETECTION | YOLOv8 & COMPUTER VISION
-
-**Repository:** [Lane-Detection-YOLO-V8](https://github.com/Arisudan/Lane-Detection-YOLO-V8)
-
-Computer vision pipeline for lane and object detection in automotive environments.
-
-- YOLOv8-based object detection.
-- OpenCV image processing.
-- Canny edge detection.
-- Hough transform for lane extraction.
-- ADAS-oriented perception workflows.
+<table width="100%">
+  <tr><td width="30%"><b>Detection</b></td><td>YOLOv8 object detection</td></tr>
+  <tr><td><b>Lane extraction</b></td><td>Canny edge detection and Hough transform</td></tr>
+  <tr><td><b>Use case</b></td><td>ADAS-oriented perception workflow</td></tr>
+</table>
 
 `YOLOv8` `OPENCV` `ADAS` `PYTHON`
+</details>
 
-### 07 — OPTICAL FLOW | LUCAS-KANADE
+<details>
+<summary><b>🎙️ ASTER: AI-enhanced infotainment</b></summary>
 
-**Repository:** [Optical-Flow-using-Lucas-Kanade](https://github.com/Arisudan/Optical-Flow-using-Lucas-Kanade)
+<br/>
 
-Exploration of motion estimation and feature tracking through the Lucas-Kanade optical flow method.
-
-`COMPUTER VISION` `OPTICAL FLOW` `OPENCV`
-
-### 08 — ASTER | AI-ENHANCED INFOTAINMENT
-
-**Repository:** [AI-Enhanced-Infotainment-System](https://github.com/Arisudan/AI-Enhanced-Infotainment-System)
-
-An AI-powered infotainment prototype integrating intelligent user interaction.
-
-- Voice-based assistant.
-- Emotion recognition.
-- Media control.
-- Intelligent interaction workflows.
+<table width="100%">
+  <tr><td width="30%"><b>Interaction</b></td><td>Voice-based assistant and intelligent interaction workflows</td></tr>
+  <tr><td><b>Vision</b></td><td>Emotion recognition</td></tr>
+  <tr><td><b>Control</b></td><td>Media control</td></tr>
+</table>
 
 `PYTHON` `AI` `COMPUTER VISION` `VOICE ASSISTANT`
+</details>
 
----
+<details>
+<summary><b>📡 Ground control, FPV and optical flow</b></summary>
 
-## 04 / TECHNOLOGY ECOSYSTEM
+<br/>
 
-Technologies and platforms across my engineering workflow.
+<table width="100%">
+  <tr><td width="30%"><b>Walle GCS</b></td><td>UAV communication, monitoring and mission workflows</td></tr>
+  <tr><td><b>Walle FPV</b></td><td>FPV UAV development and companion-computer integration</td></tr>
+  <tr><td><b>Optical Flow</b></td><td>Lucas-Kanade motion estimation and feature tracking</td></tr>
+</table>
+</details>
 
-### PROGRAMMING LANGUAGES
+<br/>
 
-<p>
-  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white" />
-</p>
-
-### EMBEDDED SYSTEMS & HARDWARE
-
-<p>
-  <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" />
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" />
-  <img src="https://img.shields.io/badge/FreeRTOS-00AEEF?style=flat-square&logo=freertos&logoColor=white" />
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pixhawk-212121?style=flat-square" />
-  <img src="https://img.shields.io/badge/Jetson-76B900?style=flat-square&logo=nvidia&logoColor=white" />
-  <img src="https://img.shields.io/badge/Radxa-222222?style=flat-square" />
-</p>
-
-### ROBOTICS & AUTONOMOUS SYSTEMS
-
-<p>
-  <img src="https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white" />
-  <img src="https://img.shields.io/badge/PX4-212121?style=flat-square" />
-  <img src="https://img.shields.io/badge/MAVLink-005571?style=flat-square" />
-  <img src="https://img.shields.io/badge/Gazebo-7B42BC?style=flat-square" />
-  <img src="https://img.shields.io/badge/ORB--SLAM3-333333?style=flat-square" />
-  <img src="https://img.shields.io/badge/RealSense-0071C5?style=flat-square" />
-  <img src="https://img.shields.io/badge/LiDAR-444444?style=flat-square" />
-</p>
-
-### AI, COMPUTER VISION & EDGE COMPUTING
-
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square" />
-  <img src="https://img.shields.io/badge/RF--DETR-444444?style=flat-square" />
-  <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white" />
-  <img src="https://img.shields.io/badge/Depth_Anything_V2-444444?style=flat-square" />
-</p>
-
-### DEVELOPMENT TOOLS & ENVIRONMENTS
-
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Keil-007ACC?style=flat-square" />
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white" />
-</p>
-
----
-
-## 05 / PROFESSIONAL JOURNEY
-
-### HTIC — IIT MADRAS RESEARCH PARK
-**Software Engineer Intern | Chennai, India**
-
-Working in an engineering and research-oriented environment at HTIC, IIT Madras Research Park.
-
-### JAYEM AUTOMOTIVES PVT. LTD.
-**Internship | 3 Months | Ondipudur, Coimbatore**
-
-Professional internship experience in the automotive engineering environment.
-
-### PSG COLLEGE OF TECHNOLOGY
-**M.E. — Embedded and Real-Time Systems**
-
-Completed postgraduate education with a focus on embedded engineering and real-time systems.
-
-### ST. JOSEPH'S COLLEGE OF ENGINEERING
-**B.E. — Electrical and Electronics Engineering**
-
-Undergraduate foundation in electrical and electronics engineering.
-
----
-
-## 06 / LEADERSHIP & RECOGNITION
-
-- **IEEE EU-REKA 2023** — Finalist.
-- Former Vice Chairperson — IEEE SJCE Student Branch.
-- Former Chairperson — IEEE SIGHT SJCE.
-- IEEE Madras Section — Volunteer.
-- IEEE Young Professionals — Global Marketing Designer.
-- Technical event organizer, public speaker and engineering community volunteer.
-
----
-
-## 07 / GITHUB ANALYTICS
-
+<!-- ===== TECH STACK ===== -->
+<a name="stack"></a>
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Arisudan&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=8A2BE2&text_color=C9D1D9&rank_icon=github" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Arisudan&hide_border=true&background=0D1117&ring=00D9FF&fire=8A2BE2&currStreakLabel=00D9FF&sideLabels=C9D1D9&dates=8B949E" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=52&section=header&text=TECH%20STACK&fontSize=22&fontColor=00D9FF&fontAlignY=55" alt="Tech stack" width="100%" />
 </p>
 
 <p align="center">
-  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arisudan&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,bash,linux,ubuntu,docker,git,github,vscode,pytorch,tensorflow,opencv,arduino,matlab,cmake&perline=8&theme=dark" />
 </p>
 
-### CONTRIBUTION ACTIVITY
+<table align="center" width="100%">
+  <tr>
+    <td width="24%" align="center"><b>🤖 ROBOTICS</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white" />
+      <img src="https://img.shields.io/badge/PX4-212121?style=flat-square" />
+      <img src="https://img.shields.io/badge/MAVLink-005571?style=flat-square" />
+      <img src="https://img.shields.io/badge/Gazebo-7B42BC?style=flat-square" />
+      <img src="https://img.shields.io/badge/ORB--SLAM3-333333?style=flat-square" />
+      <img src="https://img.shields.io/badge/LiDAR-444444?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>🧠 AI AND VISION</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+      <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square" />
+      <img src="https://img.shields.io/badge/RF--DETR-444444?style=flat-square" />
+      <img src="https://img.shields.io/badge/Depth_Anything_V2-444444?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>⚡ EDGE COMPUTE</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Jetson_Orin_NX-76B900?style=flat-square&logo=nvidia&logoColor=white" />
+      <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" />
+      <img src="https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white" />
+      <img src="https://img.shields.io/badge/Radxa-222222?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>🔩 EMBEDDED</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" />
+      <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" />
+      <img src="https://img.shields.io/badge/FreeRTOS-00AEEF?style=flat-square&logo=freertos&logoColor=white" />
+      <img src="https://img.shields.io/badge/Pixhawk-212121?style=flat-square" />
+      <img src="https://img.shields.io/badge/Keil-007ACC?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>🧰 SENSORS</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Intel_RealSense_D435i-0071C5?style=flat-square" />
+      <img src="https://img.shields.io/badge/LiDAR-444444?style=flat-square" />
+      <img src="https://img.shields.io/badge/IMU-444444?style=flat-square" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- ===== JOURNEY ===== -->
+<a name="journey"></a>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=52&section=header&text=JOURNEY&fontSize=22&fontColor=00D9FF&fontAlignY=55" alt="Journey" width="100%" />
+</p>
+
+<table align="center" width="100%">
+  <tr>
+    <th width="14%">STAGE</th>
+    <th width="36%">ROLE</th>
+    <th>WHERE</th>
+  </tr>
+  <tr>
+    <td align="center">🟢 <b>NOW</b></td>
+    <td><b>Software Engineer Intern</b></td>
+    <td>HTIC, IIT Madras Research Park · Chennai</td>
+  </tr>
+  <tr>
+    <td align="center">🏭</td>
+    <td><b>Automotive Intern</b> · 3 months</td>
+    <td>Jayem Automotives Pvt. Ltd. · Coimbatore</td>
+  </tr>
+  <tr>
+    <td align="center">🎓</td>
+    <td><b>M.E. Embedded &amp; Real-Time Systems</b></td>
+    <td>PSG College of Technology</td>
+  </tr>
+  <tr>
+    <td align="center">🎓</td>
+    <td><b>B.E. Electrical &amp; Electronics Engineering</b></td>
+    <td>St. Joseph's College of Engineering</td>
+  </tr>
+</table>
+
+<br/>
+
+<table align="center" width="100%">
+  <tr><th colspan="2">🏆 LEADERSHIP AND RECOGNITION</th></tr>
+  <tr><td width="36%"><b>IEEE EU-REKA 2023</b></td><td>Finalist</td></tr>
+  <tr><td><b>IEEE SJCE Student Branch</b></td><td>Former Vice Chairperson</td></tr>
+  <tr><td><b>IEEE SIGHT SJCE</b></td><td>Former Chairperson</td></tr>
+  <tr><td><b>IEEE Madras Section</b></td><td>Volunteer</td></tr>
+  <tr><td><b>IEEE Young Professionals</b></td><td>Global Marketing Designer</td></tr>
+</table>
+
+<br/>
+
+<!-- ===== STATS ===== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=52&section=header&text=GITHUB%20STATS&fontSize=22&fontColor=00D9FF&fontAlignY=55" alt="GitHub stats" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Arisudan&theme=radical&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" />
+</p>
+
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="50%"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Arisudan&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=8A2BE2&text_color=C9D1D9&rank_icon=github" /></td>
+    <td align="center" width="50%"><img height="165" src="https://streak-stats.demolab.com/?user=Arisudan&hide_border=true&background=0D1117&ring=00D9FF&fire=8A2BE2&currStreakLabel=00D9FF&sideLabels=C9D1D9&dates=8B949E" /></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arisudan&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" /></td>
+  </tr>
+</table>
 
 <p align="center">
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Arisudan&bg_color=0D1117&color=00D9FF&line=8A2BE2&point=FFFFFF&area=true&hide_border=true" />
 </p>
 
----
+<br/>
 
-## 08 / BEYOND ENGINEERING
+<!-- ===== BEYOND ENGINEERING ===== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=52&section=header&text=BEYOND%20ENGINEERING&fontSize=22&fontColor=00D9FF&fontAlignY=55" alt="Beyond engineering" width="100%" />
+</p>
 
-Engineering is my profession, but curiosity extends beyond it.
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="20%"><h2>🎤</h2><b>SINGING</b></td>
+    <td align="center" width="20%"><h2>✏️</h2><b>SKETCHING</b></td>
+    <td align="center" width="20%"><h2>🏃</h2><b>ATHLETICS</b></td>
+    <td align="center" width="20%"><h2>🎙️</h2><b>SPEAKING</b></td>
+    <td align="center" width="20%"><h2>📚</h2><b>LEARNING</b></td>
+  </tr>
+</table>
 
-- 🎤 Music and singing.
-- ✏️ Sketching and creative design.
-- 🏃 Athletics and sports.
-- 🎙️ Public speaking and leadership.
-- 📚 Reading, exploration and continuous learning.
+<br/>
 
----
+<!-- ===== CONTACT ===== -->
+<a name="contact"></a>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=52&section=header&text=LET'S%20BUILD%20SOMETHING&fontSize=22&fontColor=00D9FF&fontAlignY=55" alt="Contact" width="100%" />
+</p>
 
-## 09 / CONNECT WITH ME
+<p align="center"><b>Hiring for robotics, autonomy, embedded or edge-AI roles? Let's talk.</b></p>
 
 <p align="center">
-  <a href="https://github.com/Arisudan">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/arisudanth">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:arisudant@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <a href="mailto:arisudant@gmail.com"><img src="https://img.shields.io/badge/HIRE_ME-EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/arisudanth"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/Arisudan"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <!-- <a href="LINK_TO_YOUR_RESUME"><img src="https://img.shields.io/badge/RESUME-DOWNLOAD-00D9FF?style=for-the-badge&logo=readthedocs&logoColor=white" /></a> -->
 </p>
 
 <p align="center">
-  <b>Open to engineering collaboration, robotics research and innovative technology projects.</b>
-</p>
-
----
-
-<p align="center">
-  <samp>
-    ENGINEERED WITH CURIOSITY. BUILT WITH PURPOSE.
-  </samp>
-  <br/>
-  <sub>© ARISUDAN TH. | ROBOTICS · EMBEDDED SYSTEMS · AUTONOMY</sub>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:171C35,100:8A2BE2&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" width="100%" />
 </p>
