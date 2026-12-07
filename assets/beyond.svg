@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" width="900" height="190" role="img" aria-label="Beyond engineering: singing, sketching, athletics, public speaking, learning">
+  <style>
+    .tile{fill:#161B22;stroke:#30363D;stroke-width:1.5}
+    .g{fill:none;stroke:#FFC857;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .w{fill:none;stroke:#F0F6FC;stroke-width:2.5;stroke-linecap:round;animation:wave 1.6s ease-in-out infinite}
+    .lab{font:700 14px 'Segoe UI',Arial,sans-serif;fill:#F0F6FC;letter-spacing:2px;text-anchor:middle}
+    .bar{fill:#FFC857;transform-box:fill-box;transform-origin:center;animation:eq 1s ease-in-out infinite}
+    .ln{fill:none;stroke:#9DA7B3;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;animation:write 4s linear infinite}
+    @keyframes wave{0%,100%{opacity:.15}50%{opacity:1}}
+    @keyframes eq{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+    @keyframes write{0%{stroke-dashoffset:100}30%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:100}}
+  </style>
+  <rect width="900" height="190" rx="16" fill="#0D1117"/>
+
+  <!-- Singing -->
+  <g transform="translate(102,0)">
+    <rect class="tile" x="-82" y="15" width="164" height="160" rx="14"/>
+    <rect class="g" x="-9" y="42" width="18" height="34" rx="9"/>
+    <path class="g" d="M-17 64a17 17 0 0 0 34 0M0 81V94M-10 94H10"/>
+    <path class="w" d="M26 52a14 14 0 0 1 0 24"/><path class="w" d="M36 46a22 22 0 0 1 0 36" style="animation-delay:.4s"/>
+    <path class="w" d="M-26 52a14 14 0 0 0 0 24"/><path class="w" d="M-36 46a22 22 0 0 0 0 36" style="animation-delay:.4s"/>
+    <text class="lab" y="155">SINGING</text>
+  </g>
+
+  <!-- Sketching -->
+  <g transform="translate(276,0)">
+    <rect class="tile" x="-82" y="15" width="164" height="160" rx="14"/>
+    <path d="M-40 96H40" stroke="#30363D" stroke-width="2"/>
+    <path class="g" d="M-36 80q18-30 36 0t36 0" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100">
+      <animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;.7;1" dur="3.4s" repeatCount="indefinite"/>
+    </path>
+    <g>
+      <animateMotion dur="3.4s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;.7;1" path="M-36 80q18-30 36 0t36 0"/>
+      <line x1="0" y1="0" x2="15" y2="-15" stroke="#F0F6FC" stroke-width="6" stroke-linecap="round"/>
+      <circle r="2.5" fill="#FFC857"/>
+    </g>
+    <text class="lab" y="155">SKETCHING</text>
+  </g>
+
+  <!-- Athletics -->
+  <g transform="translate(450,0)">
+    <rect class="tile" x="-82" y="15" width="164" height="160" rx="14"/>
+    <ellipse cx="0" cy="72" rx="42" ry="22" fill="none" stroke="#30363D" stroke-width="6"/>
+    <circle r="3.5" fill="#FFC857" opacity=".35"><animateMotion dur="2.6s" begin="-.3s" repeatCount="indefinite" path="M-42 72a42 22 0 1 1 84 0a42 22 0 1 1-84 0"/></circle>
+    <circle r="4.5" fill="#FFC857" opacity=".6"><animateMotion dur="2.6s" begin="-.15s" repeatCount="indefinite" path="M-42 72a42 22 0 1 1 84 0a42 22 0 1 1-84 0"/></circle>
+    <circle r="6" fill="#FFC857"><animateMotion dur="2.6s" repeatCount="indefinite" path="M-42 72a42 22 0 1 1 84 0a42 22 0 1 1-84 0"/></circle>
+    <text class="lab" y="155">ATHLETICS</text>
+  </g>
+
+  <!-- Speaking -->
+  <g transform="translate(624,0)">
+    <rect class="tile" x="-82" y="15" width="164" height="160" rx="14"/>
+    <rect class="g" x="-42" y="44" width="84" height="50" rx="12"/>
+    <path class="g" d="M-24 94V108L-8 94"/>
+    <rect class="bar" x="-27" y="57" width="6" height="24" rx="3"/>
+    <rect class="bar" x="-15" y="57" width="6" height="24" rx="3" style="animation-delay:.2s"/>
+    <rect class="bar" x="-3" y="57" width="6" height="24" rx="3" style="animation-delay:.4s"/>
+    <rect class="bar" x="9" y="57" width="6" height="24" rx="3" style="animation-delay:.1s"/>
+    <rect class="bar" x="21" y="57" width="6" height="24" rx="3" style="animation-delay:.3s"/>
+    <text class="lab" y="155">SPEAKING</text>
+  </g>
+
+  <!-- Learning -->
+  <g transform="translate(798,0)">
+    <rect class="tile" x="-82" y="15" width="164" height="160" rx="14"/>
+    <rect class="g" x="-38" y="48" width="36" height="46" rx="4"/>
+    <rect class="g" x="2" y="48" width="36" height="46" rx="4"/>
+    <path class="ln" d="M-32 60H-10" pathLength="100"/>
+    <path class="ln" d="M-32 72H-10" pathLength="100" style="animation-delay:.4s"/>
+    <path class="ln" d="M-32 84H-10" pathLength="100" style="animation-delay:.8s"/>
+    <path class="ln" d="M8 60H30" pathLength="100" style="animation-delay:1.2s"/>
+    <path class="ln" d="M8 72H30" pathLength="100" style="animation-delay:1.6s"/>
+    <path class="ln" d="M8 84H30" pathLength="100" style="animation-delay:2s"/>
+    <text class="lab" y="155">LEARNING</text>
+  </g>
+</svg>
