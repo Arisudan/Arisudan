@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 56" width="800" height="56" role="img" aria-label="Tools: PX4, ROS 2, MAVLink, Jetson Orin NX, CUDA, TensorRT, ORB-SLAM3, YOLOv8, OpenCV, Gazebo, FreeRTOS, STM32, ESP32, C++, Python">
+  <defs>
+    <linearGradient id="fl" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#0D1117"/><stop offset="1" stop-color="#0D1117" stop-opacity="0"/></linearGradient>
+    <linearGradient id="fr" x1="1" x2="0" y1="0" y2="0"><stop offset="0" stop-color="#0D1117"/><stop offset="1" stop-color="#0D1117" stop-opacity="0"/></linearGradient>
+    <g id="set">
+      <rect class="p" x="0" y="10" width="150" height="36" rx="18"/><text class="x" x="75" y="34">PX4</text>
+      <rect class="p" x="160" y="10" width="150" height="36" rx="18"/><text class="x" x="235" y="34">ROS 2</text>
+      <rect class="p" x="320" y="10" width="150" height="36" rx="18"/><text class="x" x="395" y="34">MAVLink</text>
+      <rect class="p" x="480" y="10" width="150" height="36" rx="18"/><text class="x" x="555" y="34">Jetson Orin NX</text>
+      <rect class="p" x="640" y="10" width="150" height="36" rx="18"/><text class="x" x="715" y="34">CUDA</text>
+      <rect class="p" x="800" y="10" width="150" height="36" rx="18"/><text class="x" x="875" y="34">TensorRT</text>
+      <rect class="p" x="960" y="10" width="150" height="36" rx="18"/><text class="x" x="1035" y="34">ORB-SLAM3</text>
+      <rect class="p" x="1120" y="10" width="150" height="36" rx="18"/><text class="x" x="1195" y="34">YOLOv8</text>
+      <rect class="p" x="1280" y="10" width="150" height="36" rx="18"/><text class="x" x="1355" y="34">OpenCV</text>
+      <rect class="p" x="1440" y="10" width="150" height="36" rx="18"/><text class="x" x="1515" y="34">Gazebo</text>
+      <rect class="p" x="1600" y="10" width="150" height="36" rx="18"/><text class="x" x="1675" y="34">FreeRTOS</text>
+      <rect class="p" x="1760" y="10" width="150" height="36" rx="18"/><text class="x" x="1835" y="34">STM32</text>
+      <rect class="p" x="1920" y="10" width="150" height="36" rx="18"/><text class="x" x="1995" y="34">ESP32</text>
+      <rect class="p" x="2080" y="10" width="150" height="36" rx="18"/><text class="x" x="2155" y="34">C++</text>
+      <rect class="p" x="2240" y="10" width="150" height="36" rx="18"/><text class="x" x="2315" y="34">Python</text>
+    </g>
+  </defs>
+  <style>
+    .p{fill:#161B22;stroke:#FFC857;stroke-opacity:.6;stroke-width:1.2}
+    .x{font:600 15px 'Fira Code',Consolas,monospace;fill:#F0F6FC;text-anchor:middle}
+    .run{animation:run 40s linear infinite}
+    @keyframes run{to{transform:translateX(-2400px)}}
+  </style>
+  <rect width="800" height="56" fill="#0D1117" rx="12"/>
+  <g class="run">
+    <use xlink:href="#set"/>
+    <use xlink:href="#set" x="2400"/>
+  </g>
+  <rect width="70" height="56" fill="url(#fl)"/>
+  <rect x="730" width="70" height="56" fill="url(#fr)"/>
+</svg>
