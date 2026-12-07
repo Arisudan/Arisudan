@@ -96,10 +96,13 @@ flowchart LR
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arisudan/Arisudan/output/github-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/Arisudan/Arisudan/output/github-snake.svg" alt="Snake animation" width="100%" />
-  </picture>
+  <img src="./assets/snake-ladder.svg" alt="Snake and ladder board of my last 100 days of GitHub activity" width="90%" />
+</p>
+
+<p align="center"><sub>Each square is one day, oldest at the bottom left and today at the top left. Ladders are streaks of 3+ active days, snakes are idle gaps of 4+ days, and the gold snake walks through all 100 days.</sub></p>
+
+<p align="center">
+  <img src="./assets/activity-stats.svg" alt="Daily contributions for the last 7 days and the hours of the day I am most active" width="90%" />
 </p>
 
 <p align="center">
