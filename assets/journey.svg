@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 680" width="700" height="680" role="img" aria-label="Journey timeline: Software Engineer Intern at HTIC, Automotive Intern at Jayem Automotives, M.E. at PSG College of Technology, B.E. at St. Joseph's College of Engineering">
+  <style>
+    .bg{fill:#0D1117}
+    .card{fill:#161B22;stroke:#30363D;stroke-width:1.5}
+    .tag{font:600 13px 'Fira Code',Consolas,monospace;fill:#FFC857;letter-spacing:2px}
+    .t{font:700 22px 'Segoe UI',Arial,sans-serif;fill:#F0F6FC}
+    .s{font:400 17px 'Segoe UI',Arial,sans-serif;fill:#9DA7B3}
+    .link{stroke:#30363D;stroke-width:2}
+    .spine{stroke:#FFC857;stroke-width:3;stroke-dasharray:480;stroke-dashoffset:480;animation:draw 2.4s ease forwards}
+    .c{opacity:0;animation:slide .8s ease forwards}
+    .n{opacity:0;animation:fade .5s ease forwards}
+    .pulse{fill:none;stroke:#FFC857;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-out infinite}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    @keyframes fade{to{opacity:1}}
+    @keyframes slide{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:translateX(0)}}
+    @keyframes pulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(3);opacity:0}}
+  </style>
+
+  <rect class="bg" width="700" height="680" rx="18"/>
+  <line class="spine" x1="60" y1="100" x2="60" y2="580"/>
+
+  <!-- Stage 1 -->
+  <g class="n" style="animation-delay:.2s">
+    <circle cx="60" cy="100" r="9" fill="#FFC857" stroke="#FFC857" stroke-width="3"/>
+    <circle class="pulse" cx="60" cy="100" r="9"/>
+  </g>
+  <g class="c" style="animation-delay:.4s">
+    <line class="link" x1="72" y1="100" x2="100" y2="100"/>
+    <rect class="card" x="100" y="45" width="570" height="110" rx="12"/>
+    <text class="tag" x="124" y="75">PRESENT</text>
+    <text class="t" x="124" y="108">Software Engineer Intern</text>
+    <text class="s" x="124" y="135">HTIC, IIT Madras Research Park · Chennai, India</text>
+  </g>
+
+  <!-- Stage 2 -->
+  <g class="n" style="animation-delay:.7s">
+    <circle cx="60" cy="260" r="9" fill="#0D1117" stroke="#FFC857" stroke-width="3"/>
+  </g>
+  <g class="c" style="animation-delay:.9s">
+    <line class="link" x1="72" y1="260" x2="100" y2="260"/>
+    <rect class="card" x="100" y="205" width="570" height="110" rx="12"/>
+    <text class="tag" x="124" y="235">INDUSTRY</text>
+    <text class="t" x="124" y="268">Automotive Intern · 3 months</text>
+    <text class="s" x="124" y="295">Jayem Automotives Pvt. Ltd. · Ondipudur, Coimbatore</text>
+  </g>
+
+  <!-- Stage 3 -->
+  <g class="n" style="animation-delay:1.2s">
+    <circle cx="60" cy="420" r="9" fill="#0D1117" stroke="#FFC857" stroke-width="3"/>
+  </g>
+  <g class="c" style="animation-delay:1.4s">
+    <line class="link" x1="72" y1="420" x2="100" y2="420"/>
+    <rect class="card" x="100" y="365" width="570" height="110" rx="12"/>
+    <text class="tag" x="124" y="395">POSTGRADUATE</text>
+    <text class="t" x="124" y="428">M.E. Embedded &amp; Real-Time Systems</text>
+    <text class="s" x="124" y="455">PSG College of Technology · Coimbatore</text>
+  </g>
+
+  <!-- Stage 4 -->
+  <g class="n" style="animation-delay:1.7s">
+    <circle cx="60" cy="580" r="9" fill="#0D1117" stroke="#FFC857" stroke-width="3"/>
+  </g>
+  <g class="c" style="animation-delay:1.9s">
+    <line class="link" x1="72" y1="580" x2="100" y2="580"/>
+    <rect class="card" x="100" y="525" width="570" height="110" rx="12"/>
+    <text class="tag" x="124" y="555">UNDERGRADUATE</text>
+    <text class="t" x="124" y="588">B.E. Electrical &amp; Electronics Engineering</text>
+    <text class="s" x="124" y="615">St. Joseph's College of Engineering</text>
+  </g>
+</svg>
