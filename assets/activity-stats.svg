@@ -13,44 +13,44 @@
 <rect x=".75" y=".75" width="598.5" height="528.5" rx="17.5" fill="none" stroke="#243456" stroke-width="1.5"/>
 <rect x="30" y="20" width="176" height="62" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
 <text class="l" x="44" y="42">TODAY</text>
-<text class="v" x="44" y="72">0</text>
+<text class="v" x="44" y="72">4</text>
 <rect x="212" y="20" width="176" height="62" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
 <text class="l" x="226" y="42">LAST 7 DAYS</text>
-<text class="v" x="226" y="72">22</text>
+<text class="v" x="226" y="72">24</text>
 <rect x="394" y="20" width="176" height="62" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
 <text class="l" x="408" y="42">CURRENT STREAK</text>
-<text class="v" x="408" y="72">0d</text>
+<text class="v" x="408" y="72">1d</text>
 <rect x="30" y="88" width="176" height="62" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
 <text class="l" x="44" y="110">LONGEST STREAK</text>
 <text class="v" x="44" y="140">4d</text>
 <rect x="212" y="88" width="176" height="62" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
 <text class="l" x="226" y="110">ACTIVE DAYS</text>
-<text class="v" x="226" y="140">31/100</text>
+<text class="v" x="226" y="140">27/100</text>
 <rect x="394" y="88" width="176" height="62" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
 <text class="l" x="408" y="110">BEST DAY</text>
-<text class="v" x="408" y="140">15</text>
+<text class="v" x="408" y="140">13</text>
 <text class="h" x="30" y="190">LAST 7 DAYS · CONTRIBUTIONS PER DAY</text>
 <rect class="b" style="animation-delay:0.0s" x="46.6" y="277.0" width="44" height="3.0" rx="6" fill="#30363D"/>
 <text class="x" x="68.6" y="270.0">0</text>
-<text class="m" x="68.6" y="300">Fri</text>
-<rect class="b" style="animation-delay:0.1s" x="123.7" y="277.0" width="44" height="3.0" rx="6" fill="#30363D"/>
-<text class="x" x="145.7" y="270.0">0</text>
-<text class="m" x="145.7" y="300">Sat</text>
-<rect class="b" style="animation-delay:0.2s" x="200.9" y="247.3" width="44" height="32.7" rx="6" fill="#FFC857"/>
-<text class="x" x="222.9" y="240.3">7</text>
-<text class="m" x="222.9" y="300">Sun</text>
-<rect class="b" style="animation-delay:0.3s" x="278.0" y="210.0" width="44" height="70.0" rx="6" fill="#FFC857"/>
-<text class="x" x="300.0" y="203.0">15</text>
-<text class="m" x="300.0" y="300">Mon</text>
+<text class="m" x="68.6" y="300">Sat</text>
+<rect class="b" style="animation-delay:0.1s" x="123.7" y="242.3" width="44" height="37.7" rx="6" fill="#FFC857"/>
+<text class="x" x="145.7" y="235.3">7</text>
+<text class="m" x="145.7" y="300">Sun</text>
+<rect class="b" style="animation-delay:0.2s" x="200.9" y="210.0" width="44" height="70.0" rx="6" fill="#FFC857"/>
+<text class="x" x="222.9" y="203.0">13</text>
+<text class="m" x="222.9" y="300">Mon</text>
+<rect class="b" style="animation-delay:0.3s" x="278.0" y="277.0" width="44" height="3.0" rx="6" fill="#30363D"/>
+<text class="x" x="300.0" y="270.0">0</text>
+<text class="m" x="300.0" y="300">Tue</text>
 <rect class="b" style="animation-delay:0.4s" x="355.1" y="277.0" width="44" height="3.0" rx="6" fill="#30363D"/>
 <text class="x" x="377.1" y="270.0">0</text>
-<text class="m" x="377.1" y="300">Tue</text>
+<text class="m" x="377.1" y="300">Wed</text>
 <rect class="b" style="animation-delay:0.5s" x="432.3" y="277.0" width="44" height="3.0" rx="6" fill="#30363D"/>
 <text class="x" x="454.3" y="270.0">0</text>
-<text class="m" x="454.3" y="300">Wed</text>
-<rect class="b" style="animation-delay:0.6s" x="509.4" y="277.0" width="44" height="3.0" rx="6" fill="#30363D"/>
-<text class="x" x="531.4" y="270.0">0</text>
-<text class="m" x="531.4" y="300">Thu</text>
+<text class="m" x="454.3" y="300">Thu</text>
+<rect class="b" style="animation-delay:0.6s" x="509.4" y="258.5" width="44" height="21.5" rx="6" fill="#FFC857"/>
+<text class="x" x="531.4" y="251.5">4</text>
+<text class="m" x="531.4" y="300">Fri</text>
 <text class="h" x="30" y="345">WHEN I CODE · HOURS OF THE DAY (IST)</text>
 <rect class="b" style="animation-delay:0.00s" x="33.0" y="438.0" width="16" height="2.0" rx="4" fill="#30363D" opacity="1"/>
 <rect class="b" style="animation-delay:0.03s" x="55.5" y="438.0" width="16" height="2.0" rx="4" fill="#30363D" opacity="1"/>
@@ -62,15 +62,15 @@
 <rect class="b" style="animation-delay:0.21s" x="190.5" y="438.0" width="16" height="2.0" rx="4" fill="#30363D" opacity="1"/>
 <rect class="b" style="animation-delay:0.24s" x="213.0" y="438.0" width="16" height="2.0" rx="4" fill="#30363D" opacity="1"/>
 <rect class="b" style="animation-delay:0.27s" x="235.5" y="438.0" width="16" height="2.0" rx="4" fill="#30363D" opacity="1"/>
-<rect class="b" style="animation-delay:0.30s" x="258.0" y="422.9" width="16" height="17.1" rx="4" fill="#FFC857" opacity="0.46"/>
-<rect class="b" style="animation-delay:0.33s" x="280.5" y="422.9" width="16" height="17.1" rx="4" fill="#FFC857" opacity="0.46"/>
-<rect class="b" style="animation-delay:0.36s" x="303.0" y="382.9" width="16" height="57.1" rx="4" fill="#FFC857" opacity="0.71"/>
-<rect class="b" style="animation-delay:0.39s" x="325.5" y="377.1" width="16" height="62.9" rx="4" fill="#FFC857" opacity="0.74"/>
-<rect class="b" style="animation-delay:0.42s" x="348.0" y="422.9" width="16" height="17.1" rx="4" fill="#FFC857" opacity="0.46"/>
-<rect class="b" style="animation-delay:0.45s" x="370.5" y="382.9" width="16" height="57.1" rx="4" fill="#FFC857" opacity="0.71"/>
-<rect class="b" style="animation-delay:0.48s" x="393.0" y="388.6" width="16" height="51.4" rx="4" fill="#FFC857" opacity="0.67"/>
-<rect class="b" style="animation-delay:0.51s" x="415.5" y="360.0" width="16" height="80.0" rx="4" fill="#FFC857" opacity="1"/>
-<rect class="b" style="animation-delay:0.54s" x="438.0" y="371.4" width="16" height="68.6" rx="4" fill="#FFC857" opacity="0.78"/>
+<rect class="b" style="animation-delay:0.30s" x="258.0" y="438.0" width="16" height="2.0" rx="4" fill="#30363D" opacity="1"/>
+<rect class="b" style="animation-delay:0.33s" x="280.5" y="438.0" width="16" height="2.0" rx="4" fill="#30363D" opacity="1"/>
+<rect class="b" style="animation-delay:0.36s" x="303.0" y="392.0" width="16" height="48.0" rx="4" fill="#FFC857" opacity="0.65"/>
+<rect class="b" style="animation-delay:0.39s" x="325.5" y="392.0" width="16" height="48.0" rx="4" fill="#FFC857" opacity="0.65"/>
+<rect class="b" style="animation-delay:0.42s" x="348.0" y="438.0" width="16" height="2.0" rx="4" fill="#30363D" opacity="1"/>
+<rect class="b" style="animation-delay:0.45s" x="370.5" y="438.0" width="16" height="2.0" rx="4" fill="#30363D" opacity="1"/>
+<rect class="b" style="animation-delay:0.48s" x="393.0" y="424.0" width="16" height="16.0" rx="4" fill="#FFC857" opacity="0.45"/>
+<rect class="b" style="animation-delay:0.51s" x="415.5" y="392.0" width="16" height="48.0" rx="4" fill="#FFC857" opacity="0.65"/>
+<rect class="b" style="animation-delay:0.54s" x="438.0" y="360.0" width="16" height="80.0" rx="4" fill="#FFC857" opacity="1"/>
 <rect class="b" style="animation-delay:0.57s" x="460.5" y="438.0" width="16" height="2.0" rx="4" fill="#30363D" opacity="1"/>
 <rect class="b" style="animation-delay:0.60s" x="483.0" y="438.0" width="16" height="2.0" rx="4" fill="#30363D" opacity="1"/>
 <rect class="b" style="animation-delay:0.63s" x="505.5" y="438.0" width="16" height="2.0" rx="4" fill="#30363D" opacity="1"/>
@@ -81,6 +81,6 @@
 <text class="m" x="311.0" y="460">12p</text>
 <text class="m" x="446.0" y="460">6p</text>
 <text class="m" x="558.5" y="460">11p</text>
-<text class="x" x="300" y="487">Most active around 5 PM IST</text>
-<text class="m" x="300" y="512">Updated 2026-12-10 UTC · GitHub tracks activity, not time spent</text>
+<text class="x" x="300" y="487">Most active around 6 PM IST</text>
+<text class="m" x="300" y="512">Updated 2026-12-11 UTC · GitHub tracks activity, not time spent</text>
 </svg>
