@@ -49,16 +49,30 @@ flowchart LR
 
 ## Projects
 
+### Featured
+
+| Project | What it does | Stack | Status |
+|:--|:--|:--|:--|
+| **[SweepSAR](https://github.com/Arisudan/sweepsar)** | Plans search-and-rescue drone surveys offline: lawn-mower coverage, battery-aware sorties, keep-out zones, QGroundControl export. Planning only, it never controls a vehicle. | Python (no dependencies), Tkinter | Public · on PyPI · open to contributors |
+| **DroneLite** | Camera-based autonomous flight for small indoor drones. Click a point on the video to fly there, map a room, avoid obstacles from depth, follow a person. | Custom Betaflight firmware, ELRS, PyQt6 GCS, Gazebo | Private repository |
+| **[Drone 1.5](https://github.com/Arisudan/Drone-1.5)** | GPS-denied autonomous indoor quadrotor. | PX4, Jetson Orin NX, RealSense D435i, LiDAR, Gazebo | Public |
+| **[droneforge-toolkit](https://github.com/Arisudan/droneforge-toolkit)** | Dependency-free analysis tools for Betaflight blackbox log CSVs. | Python | Public |
+
+### Perception and SLAM
+
 | Project | What it does | Stack |
 |:--|:--|:--|
-| [Drone 1.5](https://github.com/Arisudan/Drone-1.5) | GPS-denied autonomous indoor quadrotor | PX4, Jetson Orin NX, RealSense D435i, LiDAR, Gazebo |
-| [DroneLite](https://github.com/Arisudan/DroneLite) | Autonomous UAV with perception-driven navigation | PX4, ROS 2, Edge AI |
-| [ORB-SLAM3 D435i](https://github.com/Arisudan/ORB_SLAM3_D435i_ROS2_Setup) | Visual and visual-inertial SLAM on ROS 2 | ORB-SLAM3, RealSense, ROS 2 |
-| [Walle GCS](https://github.com/Arisudan/Walle_GCS) | UAV ground control and mission monitoring | UAV, Telemetry |
-| [Walle FPV](https://github.com/Arisudan/Walle_FPV) | FPV UAV with companion-computer integration | UAV, Embedded computing |
-| [Lane Detection](https://github.com/Arisudan/Lane-Detection-YOLO-V8) | Lane and object detection for ADAS | YOLOv8, OpenCV, Hough |
-| [Optical Flow](https://github.com/Arisudan/Optical-Flow-using-Lucas-Kanade) | Lucas-Kanade motion estimation | OpenCV, Python |
-| [ASTER](https://github.com/Arisudan/AI-Enhanced-Infotainment-System) | AI infotainment with voice assistant and emotion recognition | Python, AI, Computer vision |
+| **[ORB-SLAM3 D435i](https://github.com/Arisudan/ORB_SLAM3_D435i_ROS2_Jazzy_Setup)** | Visual and visual-inertial SLAM on ROS 2 Jazzy. | ORB-SLAM3, RealSense, ROS 2 |
+| **[Lane Detection](https://github.com/Arisudan/Lane-Detection-YOLO-V8)** | Lane and object detection for ADAS. | YOLOv8, OpenCV, Hough |
+| **[Optical Flow](https://github.com/Arisudan/Optical-Flow-using-Lucas-Kanade)** | Lucas-Kanade motion estimation. | OpenCV, Python |
+
+### Ground control, FPV and applications
+
+| Project | What it does | Stack |
+|:--|:--|:--|
+| **[Walle GCS](https://github.com/Arisudan/Walle_GCS)** | UAV ground control and mission monitoring. | UAV, Telemetry |
+| **[Walle FPV](https://github.com/Arisudan/Walle_FPV)** | FPV UAV with companion-computer integration. | UAV, Embedded computing |
+| **[ASTER](https://github.com/Arisudan/AI-Enhanced-Infotainment-System)** | AI infotainment with voice assistant and emotion recognition. | Python, AI, Computer vision |
 
 ## Tech stack
 
