@@ -25,13 +25,10 @@
 </p>
 
 <h2 id="hire-me">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/hire-me-dark.svg">
-    <img src="./assets/headings/hire-me-light.svg" alt="Hire me" width="100%" />
-  </picture>
+  <img src="./assets/headings/hire-me.svg" alt="Hire me" width="100%" />
 </h2>
 
-| | |
+| Profile | Details |
 |:--|:--|
 | **Looking for** | Robotics, autonomy, embedded and edge-AI roles |
 | **Focus** | UAV autonomy · Visual SLAM · Perception on Jetson |
@@ -49,10 +46,7 @@
 </p>
 
 <h2 id="about">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/about-dark.svg">
-    <img src="./assets/headings/about-light.svg" alt="About" width="100%" />
-  </picture>
+  <img src="./assets/headings/about.svg" alt="About" width="100%" />
 </h2>
 
 I build **systems that sense, understand and act**: autonomous UAVs, Visual SLAM pipelines and edge-AI perception on NVIDIA Jetson.
@@ -75,10 +69,7 @@ flowchart LR
 ```
 
 <h2 id="projects">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/projects-dark.svg">
-    <img src="./assets/headings/projects-light.svg" alt="Projects" width="100%" />
-  </picture>
+  <img src="./assets/headings/projects.svg" alt="Projects" width="100%" />
 </h2>
 
 ### Featured
@@ -107,10 +98,7 @@ flowchart LR
 | **[ASTER](https://github.com/Arisudan/AI-Enhanced-Infotainment-System)** | AI infotainment with voice assistant and emotion recognition. | Python, AI, Computer vision |
 
 <h2 id="tech-stack">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/tech-stack-dark.svg">
-    <img src="./assets/headings/tech-stack-light.svg" alt="Tech stack" width="100%" />
-  </picture>
+  <img src="./assets/headings/tech-stack.svg" alt="Tech stack" width="100%" />
 </h2>
 
 <p align="center">
@@ -122,10 +110,7 @@ flowchart LR
 </p>
 
 <h2 id="journey">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/journey-dark.svg">
-    <img src="./assets/headings/journey-light.svg" alt="Journey" width="100%" />
-  </picture>
+  <img src="./assets/headings/journey.svg" alt="Journey" width="100%" />
 </h2>
 
 | Stage | Role | Where |
@@ -144,10 +129,7 @@ flowchart LR
 - Global Marketing Designer, IEEE Young Professionals
 
 <h2 id="github-analytics">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/github-analytics-dark.svg">
-    <img src="./assets/headings/github-analytics-light.svg" alt="GitHub analytics" width="100%" />
-  </picture>
+  <img src="./assets/headings/github-analytics.svg" alt="GitHub analytics" width="100%" />
 </h2>
 
 <p align="center">
@@ -156,19 +138,13 @@ flowchart LR
 </p>
 
 <h2 id="beyond-engineering">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/beyond-engineering-dark.svg">
-    <img src="./assets/headings/beyond-engineering-light.svg" alt="Beyond engineering" width="100%" />
-  </picture>
+  <img src="./assets/headings/beyond-engineering.svg" alt="Beyond engineering" width="100%" />
 </h2>
 
 Singing · Sketching · Athletics · Public speaking · Learning
 
 <h2 id="contact">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/contact-dark.svg">
-    <img src="./assets/headings/contact-light.svg" alt="Contact" width="100%" />
-  </picture>
+  <img src="./assets/headings/contact.svg" alt="Contact" width="100%" />
 </h2>
 
 <p align="center"><b>Hiring for robotics, autonomy, embedded or edge-AI roles? Let's talk.</b></p>
