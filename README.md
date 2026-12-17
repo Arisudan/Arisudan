@@ -72,53 +72,31 @@ flowchart LR
 
 ## Journey
 
-<p align="center">
-  <img src="./assets/journey.svg" alt="Journey timeline: Software Engineer Intern at HTIC IIT Madras Research Park, Automotive Intern at Jayem Automotives, M.E. at PSG College of Technology, B.E. at St. Joseph's College of Engineering" width="85%" />
-</p>
+| Stage | Role | Where |
+|:--|:--|:--|
+| **Now** | Software Engineer Intern | HTIC, IIT Madras Research Park · Chennai |
+| **Industry** | Automotive Intern (3 months) | Jayem Automotives Pvt. Ltd. · Coimbatore |
+| **Postgraduate** | M.E. Embedded & Real-Time Systems | PSG College of Technology · Coimbatore |
+| **Undergraduate** | B.E. Electrical & Electronics Engineering | St. Joseph's College of Engineering |
 
-<details>
-<summary><b>Leadership and recognition</b></summary>
+**Leadership and recognition**
 
 - IEEE EU-REKA 2023: Finalist
 - Former Vice Chairperson, IEEE SJCE Student Branch
 - Former Chairperson, IEEE SIGHT SJCE
 - Volunteer, IEEE Madras Section
 - Global Marketing Designer, IEEE Young Professionals
-</details>
 
 ## GitHub analytics
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
-    <img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D contribution graph" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <img src="./assets/snake-ladder.svg" alt="Snake and ladder board of my last 100 days of GitHub activity" width="90%" />
-</p>
-
-<p align="center"><sub>Each square is one day, oldest at the bottom left and today at the top left. Ladders are streaks of 3+ active days, snakes are idle gaps of 4+ days, and the gold snake walks through all 100 days.</sub></p>
-
-<p align="center">
-  <img src="./assets/activity-stats.svg" alt="Daily contributions for the last 7 days and the hours of the day I am most active" width="90%" />
-</p>
-
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" width="49%" />
   <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" width="49%" />
-</p>
-
-<p align="center">
-  <a href="https://thegitcity.com/"><img src="https://img.shields.io/badge/EXPLORE_MY_BUILDING_IN_GIT_CITY-3D_INTERACTIVE-8A2BE2?style=for-the-badge&logo=threedotjs&logoColor=white&labelColor=0D1117" /></a>
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most used languages by commits" width="49%" />
 </p>
 
 ## Beyond engineering
 
-<p align="center">
-  <img src="./assets/beyond.svg" alt="Singing, sketching, athletics, public speaking, learning" width="100%" />
-</p>
+Singing · Sketching · Athletics · Public speaking · Learning
 
 ## Contact
 
@@ -128,8 +106,4 @@ flowchart LR
   <a href="mailto:arisudant@gmail.com"><img src="https://img.shields.io/badge/HIRE_ME-EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://linkedin.com/in/arisudanth"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://github.com/Arisudan"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
-
-<p align="center">
-  <img src="./assets/footer.svg" alt="Engineered with curiosity. Built to sense, understand and act." width="100%" />
 </p>
