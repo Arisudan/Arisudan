@@ -24,7 +24,12 @@
   <a href="#contact"><img src="https://img.shields.io/badge/CONTACT-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
 </p>
 
-## Hire me
+<h2 id="hire-me">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/hire-me-dark.svg">
+    <img src="./assets/headings/hire-me-light.svg" alt="Hire me" width="100%" />
+  </picture>
+</h2>
 
 | | |
 |:--|:--|
@@ -33,11 +38,33 @@
 | **Now** | Software Engineer Intern, HTIC, IIT Madras Research Park |
 | **Education** | M.E. Embedded & Real-Time Systems, PSG College of Technology |
 | **Recognition** | IEEE EU-REKA 2023 Finalist |
+| **Shipped** | [SweepSAR](https://github.com/Arisudan/sweepsar): open-source search-and-rescue survey planner, on PyPI · DroneLite: camera-guided indoor drone with custom Betaflight firmware and a PyQt6 ground station |
+| **Portfolio** | [arisudan.github.io/portfolio](https://arisudan.github.io/portfolio/) |
 | **Contact** | [arisudant@gmail.com](mailto:arisudant@gmail.com) · [LinkedIn](https://linkedin.com/in/arisudanth) |
 
-## About
+<p align="center">
+  <a href="mailto:arisudant@gmail.com"><img src="https://img.shields.io/badge/EMAIL-ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/arisudanth"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://arisudan.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-FFC857?style=for-the-badge&logo=githubpages&logoColor=0D1117&labelColor=0D1117" alt="Portfolio" /></a>
+</p>
+
+<h2 id="about">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/about-dark.svg">
+    <img src="./assets/headings/about-light.svg" alt="About" width="100%" />
+  </picture>
+</h2>
 
 I build **systems that sense, understand and act**: autonomous UAVs, Visual SLAM pipelines and edge-AI perception on NVIDIA Jetson.
+
+Most of my work sits where hardware meets software: flight firmware and radio links, ground-station tools, and perception that runs on small onboard computers. I also build open-source software for public-benefit problems, such as offline search-and-rescue survey planning.
+
+| Area | What I do | Where to see it |
+|:--|:--|:--|
+| **UAV autonomy** | GPS-denied indoor flight, camera-guided navigation, obstacle avoidance from depth | [Drone 1.5](https://github.com/Arisudan/Drone-1.5) · DroneLite (private) |
+| **Perception and SLAM** | Visual and visual-inertial SLAM, detection, optical flow | [ORB-SLAM3 D435i](https://github.com/Arisudan/ORB_SLAM3_D435i_ROS2_Jazzy_Setup) · [Lane Detection](https://github.com/Arisudan/Lane-Detection-YOLO-V8) |
+| **Flight software** | Betaflight firmware builds, ELRS link, PyQt6 ground station, blackbox log analysis | DroneLite (private) · [droneforge-toolkit](https://github.com/Arisudan/droneforge-toolkit) |
+| **Open source** | Offline search-and-rescue survey planning, published on PyPI | [SweepSAR](https://github.com/Arisudan/sweepsar) |
 
 ```mermaid
 flowchart LR
@@ -47,7 +74,12 @@ flowchart LR
   A -.->|feedback| S
 ```
 
-## Projects
+<h2 id="projects">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/projects-dark.svg">
+    <img src="./assets/headings/projects-light.svg" alt="Projects" width="100%" />
+  </picture>
+</h2>
 
 ### Featured
 
@@ -74,7 +106,12 @@ flowchart LR
 | **[Walle FPV](https://github.com/Arisudan/Walle_FPV)** | FPV UAV with companion-computer integration. | UAV, Embedded computing |
 | **[ASTER](https://github.com/Arisudan/AI-Enhanced-Infotainment-System)** | AI infotainment with voice assistant and emotion recognition. | Python, AI, Computer vision |
 
-## Tech stack
+<h2 id="tech-stack">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/tech-stack-dark.svg">
+    <img src="./assets/headings/tech-stack-light.svg" alt="Tech stack" width="100%" />
+  </picture>
+</h2>
 
 <p align="center">
   <img src="./assets/stack-marquee.svg" alt="Scrolling list of tools" width="100%" />
@@ -84,7 +121,12 @@ flowchart LR
   <img src="https://skillicons.dev/icons?i=c,cpp,py,bash,linux,ubuntu,docker,git,github,vscode,pytorch,tensorflow,opencv,arduino,matlab,cmake&perline=8&theme=dark" />
 </p>
 
-## Journey
+<h2 id="journey">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/journey-dark.svg">
+    <img src="./assets/headings/journey-light.svg" alt="Journey" width="100%" />
+  </picture>
+</h2>
 
 | Stage | Role | Where |
 |:--|:--|:--|
@@ -101,18 +143,33 @@ flowchart LR
 - Volunteer, IEEE Madras Section
 - Global Marketing Designer, IEEE Young Professionals
 
-## GitHub analytics
+<h2 id="github-analytics">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/github-analytics-dark.svg">
+    <img src="./assets/headings/github-analytics-light.svg" alt="GitHub analytics" width="100%" />
+  </picture>
+</h2>
 
 <p align="center">
   <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" width="49%" />
   <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most used languages by commits" width="49%" />
 </p>
 
-## Beyond engineering
+<h2 id="beyond-engineering">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/beyond-engineering-dark.svg">
+    <img src="./assets/headings/beyond-engineering-light.svg" alt="Beyond engineering" width="100%" />
+  </picture>
+</h2>
 
 Singing · Sketching · Athletics · Public speaking · Learning
 
-## Contact
+<h2 id="contact">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/contact-dark.svg">
+    <img src="./assets/headings/contact-light.svg" alt="Contact" width="100%" />
+  </picture>
+</h2>
 
 <p align="center"><b>Hiring for robotics, autonomy, embedded or edge-AI roles? Let's talk.</b></p>
 
