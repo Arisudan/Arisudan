@@ -3,12 +3,6 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=FFC857&background=0D1117&center=true&vCenter=true&width=820&height=60&lines=Software+Engineer+Intern+%40+HTIC%2C+IIT+Madras;Drones+that+see%2C+navigate+and+decide;PX4+%C2%B7+ROS+2+%C2%B7+Jetson+Orin+NX+%C2%B7+Visual+SLAM;GPS-denied+autonomy+%C2%B7+Edge+AI+%C2%B7+Embedded" alt="Typing animation" />
-</p>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-<p align="center">
   <img src="https://img.shields.io/badge/STATUS-OPEN_TO_WORK-00E676?style=for-the-badge&labelColor=0D1117" />
   <img src="https://komarev.com/ghpvc/?username=Arisudan&label=PROFILE%20VIEWS&color=FFC857&style=for-the-badge&labelColor=0D1117" />
   <img src="https://img.shields.io/github/followers/Arisudan?label=FOLLOWERS&style=for-the-badge&color=8A2BE2&labelColor=0D1117" />
