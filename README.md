@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="ARISUDAN TH. | Embedded Systems · Robotics · Autonomous AI" width="100%" />
+  <img src="./assets/pixel-banner.svg" alt="ARISUDAN TH. | Embedded Systems · Robotics · Autonomous AI | Open to work, Chennai, India" width="100%" />
 </p>
 
 <p align="center">
